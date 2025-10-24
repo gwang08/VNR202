@@ -44,7 +44,7 @@ export default function YNghiaLichSu() {
               
               <div className="bg-blue-50 p-4 rounded-lg">
                 <p className="text-blue-900 font-semibold">
-                  "Đảng là người lãnh đạo, là bộ tham mưu, là người tổ chức lực lượng toàn dân đi tới thắng lợi"
+                  &quot;Đảng là người lãnh đạo, là bộ tham mưu, là người tổ chức lực lượng toàn dân đi tới thắng lợi&quot;
                 </p>
               </div>
               
@@ -135,7 +135,7 @@ export default function YNghiaLichSu() {
                 </div>
                 <p className="text-white/90 leading-relaxed">
                   Phát huy sức mạnh của toàn dân tộc, mọi tầng lớp nhân dân đều tham gia kháng chiến. 
-                  "Già, trẻ, gái, trai ai cũng có nhiệm vụ chiến đấu chống giặc."
+                  &quot;Già, trẻ, gái, trai ai cũng có nhiệm vụ chiến đấu chống giặc.&quot;
                 </p>
               </div>
 
@@ -158,7 +158,7 @@ export default function YNghiaLichSu() {
                   <h3 className="text-xl font-bold">Dựa Vào Dân Để Thắng Giặc</h3>
                 </div>
                 <p className="text-white/90 leading-relaxed">
-                  Tư tưởng "Dân là gốc, dân là nguồn sức mạnh vô tận". Đảng luôn gắn bó mật thiết với nhân dân, 
+                  Tư tưởng &quot;Dân là gốc, dân là nguồn sức mạnh vô tận&quot;. Đảng luôn gắn bó mật thiết với nhân dân, 
                   lấy lợi ích của nhân dân làm mục tiêu phấn đấu.
                 </p>
               </div>
@@ -288,8 +288,8 @@ export default function YNghiaLichSu() {
         >
           <Award className="w-16 h-16 mx-auto mb-6" />
           <blockquote className="text-3xl font-bold mb-6 leading-relaxed">
-            "Thắng lợi của cuộc kháng chiến chống Pháp 1945-1954 là minh chứng sống động 
-            cho vai trò lãnh đạo tuyệt đối của Đảng Cộng sản Việt Nam"
+            &quot;Thắng lợi của cuộc kháng chiến chống Pháp 1945-1954 là minh chứng sống động 
+            cho vai trò lãnh đạo tuyệt đối của Đảng Cộng sản Việt Nam&quot;
           </blockquote>
           <p className="text-xl text-white/90 leading-relaxed max-w-4xl mx-auto">
             Đảng đã xây dựng đường lối toàn dân, toàn diện kháng chiến, kết hợp sức mạnh 

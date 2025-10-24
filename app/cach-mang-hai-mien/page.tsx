@@ -21,13 +21,13 @@ export default function CachMangHaiMien() {
         </motion.div>
 
         {/* Two Regions Comparison */}
-        <div className="grid lg:grid-cols-2 gap-8 mb-16">
+  <div className="grid lg:grid-cols-2 gap-8 mb-16 items-stretch">
           {/* Miền Bắc */}
           <motion.div
             initial={{ opacity: 0, x: -50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ delay: 0.2 }}
-            className="bg-gradient-to-br from-blue-600 to-cyan-600 rounded-xl shadow-xl overflow-hidden"
+            className="bg-gradient-to-br from-blue-600 to-cyan-600 rounded-xl shadow-xl overflow-hidden h-full flex flex-col"
           >
             <div className="relative h-48">
               <Image
@@ -38,7 +38,7 @@ export default function CachMangHaiMien() {
               />
             </div>
 
-            <div className="p-8 text-white">
+            <div className="p-8 text-white flex-1 flex flex-col">
               <div className="flex items-center gap-3 mb-6">
                 <Building2 className="w-10 h-10" />
                 <h2 className="text-3xl font-bold">Miền Bắc</h2>
@@ -48,7 +48,7 @@ export default function CachMangHaiMien() {
                 Xây dựng Chủ nghĩa Xã hội
               </h3>
               
-              <div className="space-y-4">
+              <div className="space-y-4 flex-1">
                 <div className="bg-white/10 backdrop-blur-sm rounded-lg p-4">
                   <div className="flex items-center gap-2 mb-2">
                     <Factory className="w-5 h-5" />
@@ -100,7 +100,7 @@ export default function CachMangHaiMien() {
             initial={{ opacity: 0, x: 50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ delay: 0.3 }}
-            className="bg-gradient-to-br from-red-600 to-orange-600 rounded-xl shadow-xl overflow-hidden"
+            className="bg-gradient-to-br from-red-600 to-orange-600 rounded-xl shadow-xl overflow-hidden h-full flex flex-col"
           >
             <div className="relative h-48">
               <Image
@@ -111,7 +111,7 @@ export default function CachMangHaiMien() {
               />
             </div>
 
-            <div className="p-8 text-white">
+            <div className="p-8 text-white flex-1 flex flex-col">
               <div className="flex items-center gap-3 mb-6">
                 <Sword className="w-10 h-10" />
                 <h2 className="text-3xl font-bold">Miền Nam</h2>
@@ -121,7 +121,7 @@ export default function CachMangHaiMien() {
                 Đấu tranh Giải phóng
               </h3>
               
-              <div className="space-y-4">
+              <div className="space-y-4 flex-1">
                 <div className="bg-white/10 backdrop-blur-sm rounded-lg p-4">
                   <div className="flex items-center gap-2 mb-2">
                     <Users className="w-5 h-5" />
@@ -258,18 +258,18 @@ export default function CachMangHaiMien() {
           <div className="flex items-center gap-3 mb-6">
             <Scale className="w-10 h-10 text-yellow-400" />
             <h2 className="text-3xl font-bold">
-              Phản Biện Quan Điểm "Nội Chiến"
+              Phản Biện Quan Điểm &quot;Nội Chiến&quot;
             </h2>
           </div>
           
-          <div className="grid md:grid-cols-2 gap-8">
-            <div>
+          <div className="grid md:grid-cols-2 gap-8 items-stretch">
+            <div className="flex flex-col">
               <h3 className="text-2xl font-bold text-red-400 mb-4">
                 ❌ Quan điểm sai trái
               </h3>
-              <div className="bg-red-900/30 p-6 rounded-lg border-2 border-red-500">
+              <div className="bg-red-900/30 p-6 rounded-lg border-2 border-red-500 flex-1 flex flex-col justify-center">
                 <p className="text-lg mb-4">
-                  Một số quan điểm cho rằng giai đoạn 1954-1965 ở Việt Nam là "nội chiến" 
+                  Một số quan điểm cho rằng giai đoạn 1954-1965 ở Việt Nam là &quot;nội chiến&quot; 
                   giữa hai miền Nam - Bắc.
                 </p>
                 <p className="text-red-300">
@@ -278,11 +278,11 @@ export default function CachMangHaiMien() {
               </div>
             </div>
 
-            <div>
+            <div className="flex flex-col">
               <h3 className="text-2xl font-bold text-green-400 mb-4">
                 ✅ Sự thật lịch sử
               </h3>
-              <div className="bg-green-900/30 p-6 rounded-lg border-2 border-green-500">
+              <div className="bg-green-900/30 p-6 rounded-lg border-2 border-green-500 flex-1 flex flex-col justify-center">
                 <p className="text-lg mb-4 font-semibold">
                   Đây là cuộc <span className="text-yellow-300">kháng chiến giải phóng dân tộc, 
                   mang tính chính nghĩa</span>, do Đảng lãnh đạo!
@@ -353,7 +353,7 @@ export default function CachMangHaiMien() {
               <Lightbulb className="w-6 h-6 flex-shrink-0 mt-1" />
               <p><strong>Kết luận:</strong> Cuộc đấu tranh 1954-1975 là cuộc kháng chiến giải phóng dân tộc chính nghĩa, 
               thống nhất dưới sự lãnh đạo của Đảng, chống đế quốc Mỹ xâm lược và tay sai - 
-              KHÔNG PHẢI là "nội chiến"!</p>
+              KHÔNG PHẢI là &quot;nội chiến&quot;!</p>
             </div>
           </div>
         </motion.div>

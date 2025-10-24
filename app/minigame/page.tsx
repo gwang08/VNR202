@@ -779,8 +779,11 @@ function ResourceManagementGame({ onBack }: { onBack: () => void }) {
       resources.military >= action.cost.military &&
       resources.morale >= action.cost.morale
     ) {
+      // eslint-disable-next-line react-hooks/purity
       const foodBonus = Math.floor(Math.random() * 20);
+      // eslint-disable-next-line react-hooks/purity
       const militaryBonus = Math.floor(Math.random() * 20);
+      // eslint-disable-next-line react-hooks/purity
       const moraleBonus = Math.floor(Math.random() * 20);
       
       setResources({
